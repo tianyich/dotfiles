@@ -1,0 +1,12 @@
+font-family = JetBrainsMono Nerd Font
+theme = Catppuccin Macchiato
+command = /bin/zsh
+maximize = true
+clipboard-read = allow
+font-size = 16
+macos-titlebar-style = hidden
+window-colorspace = display-p3
+window-padding-x = 5
+window-padding-y = 0,4
+window-padding-balance = true
+macos-icon = blueprint

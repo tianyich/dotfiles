@@ -1,0 +1,17 @@
+# macOS metadata
+.DS_Store
+
+# Local state and potentially sensitive proxy configuration
+/clash/
+/configstore/
+/croc/
+**/.zsh_history
+**/.zcompdump*
+/nushell/history.txt
+/zed/prompts/
+
+# Backups, logs, and installed plugin copies
+**/backups/
+*_backup.*
+*.log
+/tmux/plugins/

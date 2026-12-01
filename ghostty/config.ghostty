@@ -9,6 +9,6 @@ background-blur = macos-glass-regular
 macos-titlebar-style = hidden
 window-colorspace = display-p3
 window-padding-x = 8
-window-padding-y = 4
+window-padding-y = 4,0
 window-padding-balance = true
 macos-icon = blueprint

@@ -11,6 +11,7 @@ Leader 是空格，按下后稍等即可看到 Which-key 的快捷键提示。
 | 快捷键 | 功能 |
 | --- | --- |
 | `<leader>e` | 在普通窗口打开 Oil |
+| `<leader>n` | 开关当前窗口的行号 |
 | `-` | 在浮窗打开 Oil |
 | `<leader><space>` / `<leader>ff` | 在当前工作目录搜索文件 |
 | `<leader>/` / `<leader>sg` | 搜索文本（需要 `rg`） |

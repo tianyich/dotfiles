@@ -14,6 +14,11 @@ n("<leader>b0", "<cmd>buffer #<cr>", "Last Used Buffer")
 n("<leader>bd", "<cmd>bdelete<cr>", "Delete Buffer")
 n("<leader>qq", "<cmd>qa<cr>", "Quit All")
 n("<leader>l", vim.pack.update, "Update Plugins")
+n("<leader>n", function()
+  local show = not (vim.wo.number or vim.wo.relativenumber)
+  vim.wo.number = show
+  vim.wo.relativenumber = show
+end, "Toggle Line Numbers")
 map({ "n", "i", "v" }, "<C-s>", "<cmd>write<cr><Esc>", { desc = "Save File" })
 map("v", "<", "<gv", { silent = true })
 map("v", ">", ">gv", { silent = true })

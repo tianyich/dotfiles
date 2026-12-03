@@ -15,3 +15,5 @@
 *_backup.*
 *.log
 /tmux/plugins/
+/homebrew/
+/swiftpm/
